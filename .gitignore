@@ -1,0 +1,9 @@
+data.db
+__pycache__/
+venv/
+.envvenv/
+data.db
+my_library.db
+__pycache__/
+.env
+*.pyc
